@@ -1,0 +1,58 @@
+{
+  "name": "china-true-solar-time",
+  "version": "1.0.0",
+  "description": "Zero-dependency True Solar Time (真太阳时) calculator & CLI for China and worldwide, with Equation of Time, 1986–1991 China DST auto-detection, 380+ built-in cities, and 12 Shichen (十二时辰) mapping.",
+  "main": "./src/index.js",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.js"
+    },
+    "./cities": "./data/cities.json"
+  },
+  "bin": {
+    "solar-time": "./bin/solar-time.js",
+    "china-true-solar-time": "./bin/solar-time.js"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "data/",
+    "LICENSE",
+    "README.md",
+    "README.en.md"
+  ],
+  "scripts": {
+    "test": "node --test test/solar-time.test.js"
+  },
+  "keywords": [
+    "true-solar-time",
+    "solar-time",
+    "equation-of-time",
+    "bazi",
+    "chinese-calendar",
+    "shichen",
+    "china-dst",
+    "astronomy",
+    "真太阳时",
+    "均时差",
+    "夏令时",
+    "十二时辰"
+  ],
+  "author": "Jayden (https://yuansign.cn/)",
+  "license": "MIT",
+  "homepage": "https://yuansign.cn/tools/solar-time",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jayden666z/china-true-solar-time.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Jayden666z/china-true-solar-time/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

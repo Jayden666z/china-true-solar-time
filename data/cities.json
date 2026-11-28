@@ -1,0 +1,2676 @@
+[
+  {
+    "name": "北京市",
+    "region": "直辖市",
+    "longitude": 116.41,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "天津市",
+    "region": "直辖市",
+    "longitude": 117.21,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "上海市",
+    "region": "直辖市",
+    "longitude": 121.48,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "重庆市",
+    "region": "直辖市",
+    "longitude": 106.56,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "石家庄市",
+    "region": "河北",
+    "longitude": 114.47,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "唐山市",
+    "region": "河北",
+    "longitude": 118.19,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "秦皇岛市",
+    "region": "河北",
+    "longitude": 119.61,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "邯郸市",
+    "region": "河北",
+    "longitude": 114.55,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "邢台市",
+    "region": "河北",
+    "longitude": 115.03,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "保定市",
+    "region": "河北",
+    "longitude": 115.47,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "张家口市",
+    "region": "河北",
+    "longitude": 114.89,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "承德市",
+    "region": "河北",
+    "longitude": 117.97,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "沧州市",
+    "region": "河北",
+    "longitude": 116.85,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "廊坊市",
+    "region": "河北",
+    "longitude": 116.69,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "衡水市",
+    "region": "河北",
+    "longitude": 115.68,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "太原市",
+    "region": "山西",
+    "longitude": 112.56,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "大同市",
+    "region": "山西",
+    "longitude": 113.31,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "阳泉市",
+    "region": "山西",
+    "longitude": 113.59,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "长治市",
+    "region": "山西",
+    "longitude": 113.12,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "晋城市",
+    "region": "山西",
+    "longitude": 112.86,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "朔州市",
+    "region": "山西",
+    "longitude": 112.44,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "晋中市",
+    "region": "山西",
+    "longitude": 112.76,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "运城市",
+    "region": "山西",
+    "longitude": 111.01,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "忻州市",
+    "region": "山西",
+    "longitude": 112.74,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "临汾市",
+    "region": "山西",
+    "longitude": 111.53,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "吕梁市",
+    "region": "山西",
+    "longitude": 111.15,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "呼和浩特市",
+    "region": "内蒙古",
+    "longitude": 111.76,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "包头市",
+    "region": "内蒙古",
+    "longitude": 109.85,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "乌海市",
+    "region": "内蒙古",
+    "longitude": 106.8,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "赤峰市",
+    "region": "内蒙古",
+    "longitude": 118.9,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "通辽市",
+    "region": "内蒙古",
+    "longitude": 122.25,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "鄂尔多斯市",
+    "region": "内蒙古",
+    "longitude": 109.79,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "呼伦贝尔市",
+    "region": "内蒙古",
+    "longitude": 119.77,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "巴彦淖尔市",
+    "region": "内蒙古",
+    "longitude": 107.39,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "乌兰察布市",
+    "region": "内蒙古",
+    "longitude": 113.14,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "兴安盟",
+    "region": "内蒙古",
+    "longitude": 122.04,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "锡林郭勒盟",
+    "region": "内蒙古",
+    "longitude": 116.05,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "阿拉善盟",
+    "region": "内蒙古",
+    "longitude": 105.74,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "沈阳市",
+    "region": "辽宁",
+    "longitude": 123.47,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "大连市",
+    "region": "辽宁",
+    "longitude": 121.62,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "鞍山市",
+    "region": "辽宁",
+    "longitude": 123,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "抚顺市",
+    "region": "辽宁",
+    "longitude": 123.96,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "本溪市",
+    "region": "辽宁",
+    "longitude": 123.69,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "丹东市",
+    "region": "辽宁",
+    "longitude": 124.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "锦州市",
+    "region": "辽宁",
+    "longitude": 121.13,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "营口市",
+    "region": "辽宁",
+    "longitude": 122.24,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "阜新市",
+    "region": "辽宁",
+    "longitude": 121.68,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "辽阳市",
+    "region": "辽宁",
+    "longitude": 123.24,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "盘锦市",
+    "region": "辽宁",
+    "longitude": 122.08,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "铁岭市",
+    "region": "辽宁",
+    "longitude": 123.73,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "朝阳市",
+    "region": "辽宁",
+    "longitude": 120.46,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "葫芦岛市",
+    "region": "辽宁",
+    "longitude": 120.84,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "长春市",
+    "region": "吉林",
+    "longitude": 125.33,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "吉林市",
+    "region": "吉林",
+    "longitude": 126.56,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "四平市",
+    "region": "吉林",
+    "longitude": 124.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "辽源市",
+    "region": "吉林",
+    "longitude": 125.15,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "通化市",
+    "region": "吉林",
+    "longitude": 125.95,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "白山市",
+    "region": "吉林",
+    "longitude": 126.43,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "松原市",
+    "region": "吉林",
+    "longitude": 124.83,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "白城市",
+    "region": "吉林",
+    "longitude": 122.85,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "延边朝鲜族自治州",
+    "region": "吉林",
+    "longitude": 129.48,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "哈尔滨市",
+    "region": "黑龙江",
+    "longitude": 126.54,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "齐齐哈尔市",
+    "region": "黑龙江",
+    "longitude": 123.92,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "鸡西市",
+    "region": "黑龙江",
+    "longitude": 130.98,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "鹤岗市",
+    "region": "黑龙江",
+    "longitude": 130.3,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "双鸭山市",
+    "region": "黑龙江",
+    "longitude": 131.17,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "大庆市",
+    "region": "黑龙江",
+    "longitude": 125.11,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "伊春市",
+    "region": "黑龙江",
+    "longitude": 128.85,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "佳木斯市",
+    "region": "黑龙江",
+    "longitude": 130.33,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "七台河市",
+    "region": "黑龙江",
+    "longitude": 131.01,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "牡丹江市",
+    "region": "黑龙江",
+    "longitude": 129.64,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "黑河市",
+    "region": "黑龙江",
+    "longitude": 127.54,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "绥化市",
+    "region": "黑龙江",
+    "longitude": 126.98,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "大兴安岭地区",
+    "region": "黑龙江",
+    "longitude": 124.15,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "南京市",
+    "region": "江苏",
+    "longitude": 118.8,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "无锡市",
+    "region": "江苏",
+    "longitude": 120.32,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "徐州市",
+    "region": "江苏",
+    "longitude": 117.29,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "常州市",
+    "region": "江苏",
+    "longitude": 119.98,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "苏州市",
+    "region": "江苏",
+    "longitude": 120.59,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "南通市",
+    "region": "江苏",
+    "longitude": 120.9,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "连云港市",
+    "region": "江苏",
+    "longitude": 119.23,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "淮安市",
+    "region": "江苏",
+    "longitude": 119.02,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "盐城市",
+    "region": "江苏",
+    "longitude": 120.17,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "扬州市",
+    "region": "江苏",
+    "longitude": 119.42,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "镇江市",
+    "region": "江苏",
+    "longitude": 119.43,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "泰州市",
+    "region": "江苏",
+    "longitude": 119.93,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "宿迁市",
+    "region": "江苏",
+    "longitude": 118.28,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "杭州市",
+    "region": "浙江",
+    "longitude": 120.22,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "宁波市",
+    "region": "浙江",
+    "longitude": 121.63,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "温州市",
+    "region": "浙江",
+    "longitude": 120.71,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "嘉兴市",
+    "region": "浙江",
+    "longitude": 120.76,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "湖州市",
+    "region": "浙江",
+    "longitude": 120.09,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "绍兴市",
+    "region": "浙江",
+    "longitude": 120.59,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "金华市",
+    "region": "浙江",
+    "longitude": 119.65,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "衢州市",
+    "region": "浙江",
+    "longitude": 118.87,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "舟山市",
+    "region": "浙江",
+    "longitude": 122.21,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "台州市",
+    "region": "浙江",
+    "longitude": 121.43,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "丽水市",
+    "region": "浙江",
+    "longitude": 119.93,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "合肥市",
+    "region": "安徽",
+    "longitude": 117.23,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "芜湖市",
+    "region": "安徽",
+    "longitude": 118.44,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "蚌埠市",
+    "region": "安徽",
+    "longitude": 117.4,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "淮南市",
+    "region": "安徽",
+    "longitude": 117.01,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "马鞍山市",
+    "region": "安徽",
+    "longitude": 118.51,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "淮北市",
+    "region": "安徽",
+    "longitude": 116.8,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "铜陵市",
+    "region": "安徽",
+    "longitude": 117.82,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "安庆市",
+    "region": "安徽",
+    "longitude": 117.06,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "黄山市",
+    "region": "安徽",
+    "longitude": 118.35,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "滁州市",
+    "region": "安徽",
+    "longitude": 118.34,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "阜阳市",
+    "region": "安徽",
+    "longitude": 115.82,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "宿州市",
+    "region": "安徽",
+    "longitude": 116.97,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "六安市",
+    "region": "安徽",
+    "longitude": 116.53,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "亳州市",
+    "region": "安徽",
+    "longitude": 115.78,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "池州市",
+    "region": "安徽",
+    "longitude": 117.5,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "宣城市",
+    "region": "安徽",
+    "longitude": 118.77,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "福州市",
+    "region": "福建",
+    "longitude": 119.3,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "厦门市",
+    "region": "福建",
+    "longitude": 118.1,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "莆田市",
+    "region": "福建",
+    "longitude": 119.01,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "三明市",
+    "region": "福建",
+    "longitude": 117.65,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "泉州市",
+    "region": "福建",
+    "longitude": 118.68,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "漳州市",
+    "region": "福建",
+    "longitude": 117.65,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "南平市",
+    "region": "福建",
+    "longitude": 118.18,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "龙岩市",
+    "region": "福建",
+    "longitude": 117.02,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "宁德市",
+    "region": "福建",
+    "longitude": 119.55,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "南昌市",
+    "region": "江西",
+    "longitude": 115.86,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "景德镇市",
+    "region": "江西",
+    "longitude": 117.18,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "萍乡市",
+    "region": "江西",
+    "longitude": 113.86,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "九江市",
+    "region": "江西",
+    "longitude": 116.01,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "新余市",
+    "region": "江西",
+    "longitude": 114.92,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "鹰潭市",
+    "region": "江西",
+    "longitude": 117.08,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "赣州市",
+    "region": "江西",
+    "longitude": 114.94,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "吉安市",
+    "region": "江西",
+    "longitude": 115,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "宜春市",
+    "region": "江西",
+    "longitude": 114.42,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "抚州市",
+    "region": "江西",
+    "longitude": 116.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "上饶市",
+    "region": "江西",
+    "longitude": 117.95,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "济南市",
+    "region": "山东",
+    "longitude": 117.13,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "青岛市",
+    "region": "山东",
+    "longitude": 120.39,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "淄博市",
+    "region": "山东",
+    "longitude": 118.06,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "枣庄市",
+    "region": "山东",
+    "longitude": 117.33,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "东营市",
+    "region": "山东",
+    "longitude": 118.68,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "烟台市",
+    "region": "山东",
+    "longitude": 121.45,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "潍坊市",
+    "region": "山东",
+    "longitude": 119.17,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "济宁市",
+    "region": "山东",
+    "longitude": 116.59,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "泰安市",
+    "region": "山东",
+    "longitude": 117.09,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "威海市",
+    "region": "山东",
+    "longitude": 122.13,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "日照市",
+    "region": "山东",
+    "longitude": 119.53,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "临沂市",
+    "region": "山东",
+    "longitude": 118.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "德州市",
+    "region": "山东",
+    "longitude": 116.37,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "聊城市",
+    "region": "山东",
+    "longitude": 115.99,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "滨州市",
+    "region": "山东",
+    "longitude": 117.98,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "菏泽市",
+    "region": "山东",
+    "longitude": 115.49,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "郑州市",
+    "region": "河南",
+    "longitude": 113.63,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "开封市",
+    "region": "河南",
+    "longitude": 114.31,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "洛阳市",
+    "region": "河南",
+    "longitude": 112.46,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "平顶山市",
+    "region": "河南",
+    "longitude": 113.2,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "安阳市",
+    "region": "河南",
+    "longitude": 114.4,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "鹤壁市",
+    "region": "河南",
+    "longitude": 114.3,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "新乡市",
+    "region": "河南",
+    "longitude": 113.93,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "焦作市",
+    "region": "河南",
+    "longitude": 113.25,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "濮阳市",
+    "region": "河南",
+    "longitude": 115.04,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "许昌市",
+    "region": "河南",
+    "longitude": 113.86,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "漯河市",
+    "region": "河南",
+    "longitude": 114.02,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "三门峡市",
+    "region": "河南",
+    "longitude": 111.21,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "南阳市",
+    "region": "河南",
+    "longitude": 112.53,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "商丘市",
+    "region": "河南",
+    "longitude": 115.66,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "信阳市",
+    "region": "河南",
+    "longitude": 114.1,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "周口市",
+    "region": "河南",
+    "longitude": 114.7,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "驻马店市",
+    "region": "河南",
+    "longitude": 114.03,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "武汉市",
+    "region": "湖北",
+    "longitude": 114.31,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "黄石市",
+    "region": "湖北",
+    "longitude": 115.05,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "十堰市",
+    "region": "湖北",
+    "longitude": 110.8,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "宜昌市",
+    "region": "湖北",
+    "longitude": 111.29,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "襄阳市",
+    "region": "湖北",
+    "longitude": 112.13,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "鄂州市",
+    "region": "湖北",
+    "longitude": 114.9,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "荆门市",
+    "region": "湖北",
+    "longitude": 112.21,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "孝感市",
+    "region": "湖北",
+    "longitude": 113.92,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "荆州市",
+    "region": "湖北",
+    "longitude": 112.25,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "黄冈市",
+    "region": "湖北",
+    "longitude": 114.88,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "咸宁市",
+    "region": "湖北",
+    "longitude": 114.33,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "随州市",
+    "region": "湖北",
+    "longitude": 113.39,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "恩施土家族苗族自治州",
+    "region": "湖北",
+    "longitude": 109.49,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "长沙市",
+    "region": "湖南",
+    "longitude": 112.95,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "株洲市",
+    "region": "湖南",
+    "longitude": 113.14,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "湘潭市",
+    "region": "湖南",
+    "longitude": 112.95,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "衡阳市",
+    "region": "湖南",
+    "longitude": 112.58,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "邵阳市",
+    "region": "湖南",
+    "longitude": 111.47,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "岳阳市",
+    "region": "湖南",
+    "longitude": 113.14,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "常德市",
+    "region": "湖南",
+    "longitude": 111.71,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "张家界市",
+    "region": "湖南",
+    "longitude": 110.49,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "益阳市",
+    "region": "湖南",
+    "longitude": 112.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "郴州市",
+    "region": "湖南",
+    "longitude": 113.02,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "永州市",
+    "region": "湖南",
+    "longitude": 111.62,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "怀化市",
+    "region": "湖南",
+    "longitude": 110.01,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "娄底市",
+    "region": "湖南",
+    "longitude": 112,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "湘西土家族苗族自治州",
+    "region": "湖南",
+    "longitude": 109.75,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "广州市",
+    "region": "广东",
+    "longitude": 113.27,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "韶关市",
+    "region": "广东",
+    "longitude": 113.6,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "深圳市",
+    "region": "广东",
+    "longitude": 114.06,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "珠海市",
+    "region": "广东",
+    "longitude": 113.58,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "汕头市",
+    "region": "广东",
+    "longitude": 116.69,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "佛山市",
+    "region": "广东",
+    "longitude": 113.13,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "江门市",
+    "region": "广东",
+    "longitude": 113.09,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "湛江市",
+    "region": "广东",
+    "longitude": 110.37,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "茂名市",
+    "region": "广东",
+    "longitude": 110.93,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "肇庆市",
+    "region": "广东",
+    "longitude": 112.47,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "惠州市",
+    "region": "广东",
+    "longitude": 114.42,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "梅州市",
+    "region": "广东",
+    "longitude": 116.13,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "汕尾市",
+    "region": "广东",
+    "longitude": 115.38,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "河源市",
+    "region": "广东",
+    "longitude": 114.71,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "阳江市",
+    "region": "广东",
+    "longitude": 111.99,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "清远市",
+    "region": "广东",
+    "longitude": 113.06,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "东莞市",
+    "region": "广东",
+    "longitude": 113.76,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "中山市",
+    "region": "广东",
+    "longitude": 113.4,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "潮州市",
+    "region": "广东",
+    "longitude": 116.63,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "揭阳市",
+    "region": "广东",
+    "longitude": 116.38,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "云浮市",
+    "region": "广东",
+    "longitude": 112.05,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "南宁市",
+    "region": "广西",
+    "longitude": 108.37,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "柳州市",
+    "region": "广西",
+    "longitude": 109.43,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "桂林市",
+    "region": "广西",
+    "longitude": 110.2,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "梧州市",
+    "region": "广西",
+    "longitude": 111.29,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "北海市",
+    "region": "广西",
+    "longitude": 109.13,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "防城港市",
+    "region": "广西",
+    "longitude": 108.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "钦州市",
+    "region": "广西",
+    "longitude": 108.66,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "贵港市",
+    "region": "广西",
+    "longitude": 109.61,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "玉林市",
+    "region": "广西",
+    "longitude": 110.19,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "百色市",
+    "region": "广西",
+    "longitude": 106.62,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "贺州市",
+    "region": "广西",
+    "longitude": 111.57,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "河池市",
+    "region": "广西",
+    "longitude": 108.09,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "来宾市",
+    "region": "广西",
+    "longitude": 109.23,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "崇左市",
+    "region": "广西",
+    "longitude": 107.37,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "海口市",
+    "region": "海南",
+    "longitude": 110.33,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "三亚市",
+    "region": "海南",
+    "longitude": 109.52,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "三沙市",
+    "region": "海南",
+    "longitude": 112.26,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "儋州市",
+    "region": "海南",
+    "longitude": 109.17,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "成都市",
+    "region": "四川",
+    "longitude": 104.08,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "自贡市",
+    "region": "四川",
+    "longitude": 104.78,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "攀枝花市",
+    "region": "四川",
+    "longitude": 101.73,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "泸州市",
+    "region": "四川",
+    "longitude": 105.45,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "德阳市",
+    "region": "四川",
+    "longitude": 104.4,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "绵阳市",
+    "region": "四川",
+    "longitude": 104.69,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "广元市",
+    "region": "四川",
+    "longitude": 105.85,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "遂宁市",
+    "region": "四川",
+    "longitude": 105.6,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "内江市",
+    "region": "四川",
+    "longitude": 105.06,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "乐山市",
+    "region": "四川",
+    "longitude": 103.77,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "南充市",
+    "region": "四川",
+    "longitude": 106.12,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "眉山市",
+    "region": "四川",
+    "longitude": 103.86,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "宜宾市",
+    "region": "四川",
+    "longitude": 104.65,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "广安市",
+    "region": "四川",
+    "longitude": 106.64,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "达州市",
+    "region": "四川",
+    "longitude": 107.47,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "雅安市",
+    "region": "四川",
+    "longitude": 103.05,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "巴中市",
+    "region": "四川",
+    "longitude": 106.75,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "资阳市",
+    "region": "四川",
+    "longitude": 104.63,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "阿坝藏族羌族自治州",
+    "region": "四川",
+    "longitude": 101.71,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "甘孜藏族自治州",
+    "region": "四川",
+    "longitude": 101.97,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "凉山彝族自治州",
+    "region": "四川",
+    "longitude": 102.27,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "贵阳市",
+    "region": "贵州",
+    "longitude": 106.64,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "六盘水市",
+    "region": "贵州",
+    "longitude": 104.84,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "遵义市",
+    "region": "贵州",
+    "longitude": 106.93,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "安顺市",
+    "region": "贵州",
+    "longitude": 105.95,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "毕节市",
+    "region": "贵州",
+    "longitude": 105.3,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "铜仁市",
+    "region": "贵州",
+    "longitude": 109.2,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "黔西南布依族苗族自治州",
+    "region": "贵州",
+    "longitude": 106.04,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "黔东南苗族侗族自治州",
+    "region": "贵州",
+    "longitude": 107.99,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "黔南布依族苗族自治州",
+    "region": "贵州",
+    "longitude": 107.53,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "昆明市",
+    "region": "云南",
+    "longitude": 102.85,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "曲靖市",
+    "region": "云南",
+    "longitude": 103.8,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "玉溪市",
+    "region": "云南",
+    "longitude": 102.55,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "保山市",
+    "region": "云南",
+    "longitude": 99.18,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "昭通市",
+    "region": "云南",
+    "longitude": 103.72,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "丽江市",
+    "region": "云南",
+    "longitude": 100.23,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "普洱市",
+    "region": "云南",
+    "longitude": 100.97,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "临沧市",
+    "region": "云南",
+    "longitude": 100.1,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "楚雄彝族自治州",
+    "region": "云南",
+    "longitude": 101.53,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "红河哈尼族彝族自治州",
+    "region": "云南",
+    "longitude": 102.43,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "文山壮族苗族自治州",
+    "region": "云南",
+    "longitude": 104.22,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "西双版纳傣族自治州",
+    "region": "云南",
+    "longitude": 100.8,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "大理白族自治州",
+    "region": "云南",
+    "longitude": 100.24,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "德宏傣族景颇族自治州",
+    "region": "云南",
+    "longitude": 98.59,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "怒江傈僳族自治州",
+    "region": "云南",
+    "longitude": 98.86,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "迪庆藏族自治州",
+    "region": "云南",
+    "longitude": 99.71,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "拉萨市",
+    "region": "西藏",
+    "longitude": 91.12,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "日喀则市",
+    "region": "西藏",
+    "longitude": 88.89,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "昌都市",
+    "region": "西藏",
+    "longitude": 97.18,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "林芝市",
+    "region": "西藏",
+    "longitude": 94.37,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "山南市",
+    "region": "西藏",
+    "longitude": 91.78,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "那曲市",
+    "region": "西藏",
+    "longitude": 92.06,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "阿里地区",
+    "region": "西藏",
+    "longitude": 80.11,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "西安市",
+    "region": "陕西",
+    "longitude": 108.95,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "铜川市",
+    "region": "陕西",
+    "longitude": 108.95,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "宝鸡市",
+    "region": "陕西",
+    "longitude": 107.24,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "咸阳市",
+    "region": "陕西",
+    "longitude": 108.72,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "渭南市",
+    "region": "陕西",
+    "longitude": 109.52,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "延安市",
+    "region": "陕西",
+    "longitude": 109.5,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "汉中市",
+    "region": "陕西",
+    "longitude": 107.03,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "榆林市",
+    "region": "陕西",
+    "longitude": 109.74,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "安康市",
+    "region": "陕西",
+    "longitude": 109.04,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "商洛市",
+    "region": "陕西",
+    "longitude": 109.92,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "兰州市",
+    "region": "甘肃",
+    "longitude": 103.84,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "嘉峪关市",
+    "region": "甘肃",
+    "longitude": 98.3,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "金昌市",
+    "region": "甘肃",
+    "longitude": 102.19,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "白银市",
+    "region": "甘肃",
+    "longitude": 104.14,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "天水市",
+    "region": "甘肃",
+    "longitude": 105.73,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "武威市",
+    "region": "甘肃",
+    "longitude": 102.64,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "张掖市",
+    "region": "甘肃",
+    "longitude": 100.46,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "平凉市",
+    "region": "甘肃",
+    "longitude": 106.67,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "酒泉市",
+    "region": "甘肃",
+    "longitude": 98.5,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "庆阳市",
+    "region": "甘肃",
+    "longitude": 107.65,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "定西市",
+    "region": "甘肃",
+    "longitude": 104.63,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "陇南市",
+    "region": "甘肃",
+    "longitude": 104.93,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "临夏回族自治州",
+    "region": "甘肃",
+    "longitude": 103.25,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "甘南藏族自治州",
+    "region": "甘肃",
+    "longitude": 102.92,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "西宁市",
+    "region": "青海",
+    "longitude": 101.78,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "海东市",
+    "region": "青海",
+    "longitude": 102.11,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "海北藏族自治州",
+    "region": "青海",
+    "longitude": 100.91,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "黄南藏族自治州",
+    "region": "青海",
+    "longitude": 102.02,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "海南藏族自治州",
+    "region": "青海",
+    "longitude": 100.63,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "果洛藏族自治州",
+    "region": "青海",
+    "longitude": 100.25,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "玉树藏族自治州",
+    "region": "青海",
+    "longitude": 97.01,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "海西蒙古族藏族自治州",
+    "region": "青海",
+    "longitude": 97.38,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "银川市",
+    "region": "宁夏",
+    "longitude": 106.24,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "石嘴山市",
+    "region": "宁夏",
+    "longitude": 106.39,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "吴忠市",
+    "region": "宁夏",
+    "longitude": 106.21,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "固原市",
+    "region": "宁夏",
+    "longitude": 106.25,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "中卫市",
+    "region": "宁夏",
+    "longitude": 105.2,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "乌鲁木齐市",
+    "region": "新疆",
+    "longitude": 87.62,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "克拉玛依市",
+    "region": "新疆",
+    "longitude": 84.9,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "吐鲁番市",
+    "region": "新疆",
+    "longitude": 89.2,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "哈密市",
+    "region": "新疆",
+    "longitude": 93.52,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "昌吉回族自治州",
+    "region": "新疆",
+    "longitude": 87.32,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "博尔塔拉蒙古自治州",
+    "region": "新疆",
+    "longitude": 82.07,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "巴音郭楞蒙古自治州",
+    "region": "新疆",
+    "longitude": 86.15,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "阿克苏地区",
+    "region": "新疆",
+    "longitude": 80.27,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "克孜勒苏柯尔克孜自治州",
+    "region": "新疆",
+    "longitude": 76.17,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "喀什地区",
+    "region": "新疆",
+    "longitude": 76,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "和田地区",
+    "region": "新疆",
+    "longitude": 79.93,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "伊犁哈萨克自治州",
+    "region": "新疆",
+    "longitude": 81.33,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "塔城地区",
+    "region": "新疆",
+    "longitude": 82.99,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "阿勒泰地区",
+    "region": "新疆",
+    "longitude": 88.15,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "自治区",
+    "region": "新疆",
+    "longitude": 87.63,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "济源市",
+    "region": "河南",
+    "longitude": 112.59,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "仙桃市",
+    "region": "湖北",
+    "longitude": 114.35,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "潜江市",
+    "region": "湖北",
+    "longitude": 114.35,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "天门市",
+    "region": "湖北",
+    "longitude": 114.35,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "神农架林区",
+    "region": "湖北",
+    "longitude": 114.35,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "五指山市",
+    "region": "海南",
+    "longitude": 110.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "琼海市",
+    "region": "海南",
+    "longitude": 110.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "文昌市",
+    "region": "海南",
+    "longitude": 110.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "万宁市",
+    "region": "海南",
+    "longitude": 110.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "东方市",
+    "region": "海南",
+    "longitude": 110.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "定安县",
+    "region": "海南",
+    "longitude": 110.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "屯昌县",
+    "region": "海南",
+    "longitude": 110.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "澄迈县",
+    "region": "海南",
+    "longitude": 110.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "临高县",
+    "region": "海南",
+    "longitude": 110.36,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "白沙黎族自治县",
+    "region": "海南",
+    "longitude": 110.47,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "昌江黎族自治县",
+    "region": "海南",
+    "longitude": 110.47,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "乐东黎族自治县",
+    "region": "海南",
+    "longitude": 109.18,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "陵水黎族自治县",
+    "region": "海南",
+    "longitude": 110.47,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "保亭黎族苗族自治县",
+    "region": "海南",
+    "longitude": 110.47,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "琼中黎族苗族自治县",
+    "region": "海南",
+    "longitude": 110.47,
+    "timezone": 8,
+    "chinaMainland": true
+  },
+  {
+    "name": "香港",
+    "region": "港澳台",
+    "longitude": 114.17,
+    "timezone": 8,
+    "chinaMainland": false
+  },
+  {
+    "name": "澳门",
+    "region": "港澳台",
+    "longitude": 113.54,
+    "timezone": 8,
+    "chinaMainland": false
+  },
+  {
+    "name": "台北市",
+    "region": "港澳台",
+    "longitude": 121.56,
+    "timezone": 8,
+    "chinaMainland": false
+  },
+  {
+    "name": "台中市",
+    "region": "港澳台",
+    "longitude": 120.68,
+    "timezone": 8,
+    "chinaMainland": false
+  },
+  {
+    "name": "高雄市",
+    "region": "港澳台",
+    "longitude": 120.3,
+    "timezone": 8,
+    "chinaMainland": false
+  },
+  {
+    "name": "新加坡",
+    "region": "海外",
+    "longitude": 103.82,
+    "timezone": 8,
+    "chinaMainland": false
+  },
+  {
+    "name": "吉隆坡",
+    "region": "海外",
+    "longitude": 101.69,
+    "timezone": 8,
+    "chinaMainland": false
+  },
+  {
+    "name": "东京",
+    "region": "海外",
+    "longitude": 139.69,
+    "timezone": 9,
+    "chinaMainland": false
+  },
+  {
+    "name": "大阪",
+    "region": "海外",
+    "longitude": 135.5,
+    "timezone": 9,
+    "chinaMainland": false
+  },
+  {
+    "name": "首尔",
+    "region": "海外",
+    "longitude": 126.98,
+    "timezone": 9,
+    "chinaMainland": false
+  },
+  {
+    "name": "曼谷",
+    "region": "海外",
+    "longitude": 100.5,
+    "timezone": 7,
+    "chinaMainland": false
+  },
+  {
+    "name": "悉尼",
+    "region": "海外",
+    "longitude": 151.21,
+    "timezone": 10,
+    "chinaMainland": false
+  },
+  {
+    "name": "墨尔本",
+    "region": "海外",
+    "longitude": 144.96,
+    "timezone": 10,
+    "chinaMainland": false
+  },
+  {
+    "name": "奥克兰",
+    "region": "海外",
+    "longitude": 174.76,
+    "timezone": 12,
+    "chinaMainland": false
+  },
+  {
+    "name": "伦敦",
+    "region": "海外",
+    "longitude": -0.13,
+    "timezone": 0,
+    "chinaMainland": false
+  },
+  {
+    "name": "巴黎",
+    "region": "海外",
+    "longitude": 2.35,
+    "timezone": 1,
+    "chinaMainland": false
+  },
+  {
+    "name": "法兰克福",
+    "region": "海外",
+    "longitude": 8.68,
+    "timezone": 1,
+    "chinaMainland": false
+  },
+  {
+    "name": "纽约",
+    "region": "海外",
+    "longitude": -74.01,
+    "timezone": -5,
+    "chinaMainland": false
+  },
+  {
+    "name": "多伦多",
+    "region": "海外",
+    "longitude": -79.38,
+    "timezone": -5,
+    "chinaMainland": false
+  },
+  {
+    "name": "芝加哥",
+    "region": "海外",
+    "longitude": -87.63,
+    "timezone": -6,
+    "chinaMainland": false
+  },
+  {
+    "name": "洛杉矶",
+    "region": "海外",
+    "longitude": -118.24,
+    "timezone": -8,
+    "chinaMainland": false
+  },
+  {
+    "name": "旧金山",
+    "region": "海外",
+    "longitude": -122.42,
+    "timezone": -8,
+    "chinaMainland": false
+  },
+  {
+    "name": "西雅图",
+    "region": "海外",
+    "longitude": -122.33,
+    "timezone": -8,
+    "chinaMainland": false
+  },
+  {
+    "name": "温哥华",
+    "region": "海外",
+    "longitude": -123.12,
+    "timezone": -8,
+    "chinaMainland": false
+  }
+]
